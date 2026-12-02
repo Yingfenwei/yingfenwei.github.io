@@ -25,6 +25,14 @@ const homepageContent = {
   "publications": [
     {
       "year": 2026,
+      "title": "Hexagonal WNₓ bottom electrodes for Al₁₋ₓScₓN ferroelectric capacitors",
+      "authors": "Xuanyu Zhao, Zhipeng Chen, Yicheng Luo, Yu Li, Hao Jiang, Qi Liu, Yingfen Wei",
+      "venue": "Applied Physics Letters",
+      "url": "https://doi.org/10.1063/5.0357229",
+      "citation": "129(21), 212903 (2026)"
+    },
+    {
+      "year": 2026,
       "title": "Polymorphic Hf(Zr)O2‑Based Films for High‑k Dielectrics",
       "authors": "Beikai Ding, Haoyu Lu, Xuanyu Zhao, Yu Li, Li Zheng, Shiwei Xia, Qi Liu, Hao Jiang*, Yingfen Wei*",
       "venue": "Nano Letters",
